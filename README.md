@@ -28,6 +28,3 @@ If you publish your own version, change `gecko.id` in `manifest.json`.
 - Fast requests may get you rate limited or get your account flagged.
 - Not yet tested on a real account.
 - Not affiliated with or endorsed by Reddit.
-
-## License
-MIT
